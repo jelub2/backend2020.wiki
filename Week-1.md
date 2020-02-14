@@ -52,3 +52,8 @@ website: relatieplanet.nl
 bumble.com
 platform: native app
 Unique selling point: De vrouw moet het gesprek starten
+
+## Job Stories
+When I, I want to, So i.
++ One
++ Two
