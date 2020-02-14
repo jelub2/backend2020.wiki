@@ -2,14 +2,13 @@
 
 ## First ideas
 #### Am I the only one .. ?
-Een app gebasseerd op vragen waarvan mensen denken dat zij uniek zijn
+Een app gebasseerd op vragen waarvan mensen denken waar zij uniek zijn.
 
 #### Go together
 Een platform waarop personen elkaar kunnen matchen op deelname van een activiteit. Connect online, met offline.
 
 #### InTeam
 Een platform waar personen een team kunnen samenstellen. Denk aan sport, maar wie weet ook projectteams.
-Gebasseerd op interesses of
 
 #### Question my answer
 Wat zijn de ongemakken van bv. Tinder. Wie begint het gesprek en wat zeg je dan. Let's turn the tables: Het antwoord is er al, nu de vraag?
@@ -20,8 +19,21 @@ In dit benchmark onderzoek bekijk ik verschillende platformen waarop mensen elka
 
 ### Klup
 Website: Kluppen.nl
-Platform: Website, Web app en Native ap
+Platform: Website, Web app en Native app  
+Klup is een platform met een zeer specifieke doelgroep, namelijk actieve 50 plussers. Het wordt niet gecommuniceerd als dating app, maar heeft wel raakvlakken met dit onderwerp. De bedoeling is dat de gebruikers activiteiten op de app plaatsen, waar andere gebruikers aan deelnemen. Op deze manier ontmoeten mensen elkaar offline. 
 
+Hoe word ik lid:
+Het is gemakkelijk om een account te registreren bij Klup. Na het invullen van het registratieformulier kan ik gebruik maken van het platform. De volgende dingen worden gevraagd tijdens de registratie:
++ Naam
++ leeftijd(moet 50+ zijn) 
++ Woonplaats 
++ Email
++ Interesses
++ Foto
++ Beschrijving
+
+Je krijgt de eerste maand gratis en kunt dan onbeperkt gebruik maken. Na deze maand kun je gratis maanden verdienen met het organiseren van activiteiten. Of een bijdrage betalen van ongeveer 5 euro in de maand.
+ 
 ### Tinder
 website: tinder.com
 Platform: Native app en web app
