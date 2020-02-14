@@ -5,7 +5,7 @@
 Een app gebasseerd op vragen waarvan mensen denken dat zij uniek zijn
 
 #### Go together
-Een platform waarop personen elkaar kunnen matchen op deelname van een activiteit.
+Een platform waarop personen elkaar kunnen matchen op deelname van een activiteit. Connect online, met offline.
 
 #### InTeam
 Een platform waar personen een team kunnen samenstellen. Denk aan sport, maar wie weet ook projectteams.
