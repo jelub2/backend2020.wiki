@@ -53,6 +53,12 @@ bumble.com
 platform: native app
 Unique selling point: De vrouw moet het gesprek starten
 
+## User interactions
+### Users intentions
+### User search
+### User actions
+### Playful user interactions
+
 ## Job Stories
 When I, I want to, So i.
 + One
