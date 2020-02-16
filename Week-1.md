@@ -77,20 +77,32 @@ Unique selling point: De vrouw moet het gesprek starten
 ## User interactions
 ### Users intentions
 + Vinden van een partner
- ..* Langdurig
- ..* Kortdurig 
- ..* Vriendschappelijk
- ..* Date
+ * Langdurig
+ * Kortdurig 
+ * Vriendschappelijk
+ * Date
 + Mensen ontmoeten
 + Gesprekken voeren
 
 ### User search
-+
-+
-+
++ Ander geslacht
++ Zelfde geslacht
++ Beide
 
 ### User actions
++ Liken
++ Reageren
++ Zoeken
++ Profiel aanmaken
++ Profiel bewerken
++ Chatten
++ Betalen
++ Registreren
+
 ### Playful user interactions
++ Swipen
++ Gif/emoticons versturen
++ Porren
 
 ## Job Stories
 When I, I want to, So i.
