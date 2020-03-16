@@ -108,3 +108,10 @@ Unique selling point: De vrouw moet het gesprek starten
 When I, I want to, So i.
 + One
 + Two
+
+# Tech
+Opzetten van een Express server met een aantal static files
+dependencies:
+' npm install express'
+devdependencies:
+' npm install nodemon --save-dev nodemon'
