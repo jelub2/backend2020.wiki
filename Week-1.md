@@ -110,8 +110,8 @@ When I, I want to, So i.
 + Two
 
 # Tech
-Opzetten van een Express server met een aantal static files
-dependencies:
-' npm install express'
-devdependencies:
-' npm install nodemon --save-dev nodemon'
+Opzetten van een Express server met een aantal static files  
+dependencies:  
+' npm install express'  
+devdependencies:  
+' npm install nodemon --save-dev nodemon'  
