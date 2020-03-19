@@ -110,11 +110,6 @@ De volgende dingen worden gevraagd voor het profiel:
 + Gif/emoticons versturen
 + Porren
 
-## Job Stories
-When I, I want to, So i.
-+ One
-+ Two
-
 # Tech
 Opzetten van een Express server met een aantal static files  
 dependencies:  
