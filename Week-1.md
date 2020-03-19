@@ -110,6 +110,8 @@ De volgende dingen worden gevraagd voor het profiel:
 + Gif/emoticons versturen
 + Porren
 
+# Styleguide
+![Style guide project tech](https://github.com/jelub2/backend2020/blob/master/project_tech/Styleguide.png?raw=true)
 # Tech
 Opzetten van een Express server met een aantal static files  
 dependencies:  
