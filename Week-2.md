@@ -6,7 +6,7 @@ Wanneer ik als gebruiker van de web applicatie mij verveel en graag mensen offli
 ## Wire frames
 
 
-
+## Node JS
 Nieuwe opzet mappenstructuur  
 --views  
 ---pages  
