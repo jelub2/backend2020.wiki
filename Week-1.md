@@ -49,30 +49,36 @@ Registreren kan via facebook of het aanmaken van een account via email. Tinder v
 
 In het profiel is het mogelijk om bepaalde dingen wel te delen, zo is het ook mogelijk om instagram of spotify te koppelen.
 
-### e-matching
-website: e-matching.nl
-
-
-### pepper
-website: pepper.nl
-
-
 ### happn
 website: happn.com
 platform: native app
+Happn houdt de locatie bij waar je geweest bent. Deze locatie vergelijkt Happn met locaties van anderen en op basis hiervan krijg je profielen te zien. Deze profielen kun je liken en bij een like van beide zijden wordt je gematcht. Daarna kun je chatberichten sturen en het profiel van de ander bekijken.
 
-
-### Hinge
-website: hinge.com
-
-
-### relatieplanet
-website: relatieplanet.nl
+Hoe word ik lid:
+Op happen kun je lid worden met de gegevens van facebook. Je kun ook je mobiele nummer gebruiken. Bij het gebruik van je mobiele nummer wordt een bericht gestuurd met een verificatiecode. Vervolgens worden de volgende dingen gevraagd: 
++ Voornaam
++ Leeftijd
++ Geboortedatum
++ Geslacht
++ en voorkeur voor geslacht
++ e-mailadres
++ Foto's 
 
 ### Bumble
 bumble.com
 platform: native app
-Unique selling point: De vrouw moet het gesprek starten
+Unique selling point: De vrouw moet het gesprek starten. Bumble is opgericht door een oprichter van Tinder. Bumble heeft gelijkenissen met de Tinder app, maar ze hebben het zo ingericht dat de vrouw het gesprek start. 
+
+Hoe word ik lid?
+Voor het aanmaken van een profiel kun je facebook gebruiken.
+De volgende dingen worden gevraagd voor het profiel: 
++ Naam 
++ Geboortedatum
++ Geslacht
++ Beroep
++ Voorkeur M/V
++ Leeftijd
++ Profieltekst
 
 ## User interactions
 ### Users intentions
