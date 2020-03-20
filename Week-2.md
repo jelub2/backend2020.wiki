@@ -21,5 +21,5 @@ Voor het gebruik van ejs templates de volgende module:
 'npm install ejs'
 Sources  
 EJS-templating:  
-[title]https://scotch.io/tutorials/use-ejs-to-template-your-node-application
-[title]https://ejs.co/
+[Bron scotch.io](https://scotch.io/tutorials/use-ejs-to-template-your-node-application)
+[Bron ejs.co](https://ejs.co/)
